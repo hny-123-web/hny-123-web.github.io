@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal webpage of Haining Yu — CSI205TC Networking and Distributed Computing coursework" />
+  <title>Haining Yu | Personal Webpage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation bar -->
+  <header class="navbar" id="top">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">Haining<span>Yu</span></a>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="theme-toggle" class="theme-btn" title="Toggle dark mode" aria-label="Toggle dark mode">🌙</button>
+    </div>
+  </header>
+
+  <!-- Hero section -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="avatar" aria-hidden="true">HY</div>
+      <h1>Hello, I'm <span class="accent">Haining Yu</span></h1>
+      <p class="subtitle">Student ID 2472379 · Xi'an Jiaotong-Liverpool University</p>
+      <p class="tagline">
+        Academy of Artificial Intelligence and Advanced Technology.<br />
+        Interested in computer networks, distributed computing and big-data systems —
+        this page is deployed on <strong>GitHub Pages</strong> as part of
+        <strong>CSI205TC Networking and Distributed Computing</strong>.
+      </p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#projects">View my work</a>
+        <a class="btn ghost" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <div class="wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+        <path d="M0,64 C240,96 480,16 720,48 C960,80 1200,24 1440,56 L1440,90 L0,90 Z"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title reveal">About Me</h2>
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card-icon">🎓</div>
+          <h3>Education</h3>
+          <p>Undergraduate student at Xi'an Jiaotong-Liverpool University (XJTLU),
+             Taicang campus, Academy of Artificial Intelligence and Advanced Technology.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon">🌐</div>
+          <h3>Networking</h3>
+          <p>Socket programming with TCP/UDP, HTTP protocol analysis, packet capture
+             with Wireshark, and network tools such as ping, tracert and nslookup.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon">🗄️</div>
+          <h3>Distributed Systems</h3>
+          <p>MapReduce word counting in plain Python, Hadoop HDFS, PySpark
+             RDD/DataFrame programming and Spark MLlib machine learning pipelines.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section alt" id="skills">
+    <div class="container">
+      <h2 class="section-title reveal">Skills</h2>
+      <div class="skills">
+        <div class="skill reveal"><span>Python</span><div class="bar"><div class="fill" data-w="90"></div></div></div>
+        <div class="skill reveal"><span>Socket Programming</span><div class="bar"><div class="fill" data-w="85"></div></div></div>
+        <div class="skill reveal"><span>Wireshark / Network Analysis</span><div class="bar"><div class="fill" data-w="80"></div></div></div>
+        <div class="skill reveal"><span>Hadoop &amp; Spark (PySpark)</span><div class="bar"><div class="fill" data-w="75"></div></div></div>
+        <div class="skill reveal"><span>HTML / CSS / JavaScript</span><div class="bar"><div class="fill" data-w="70"></div></div></div>
+        <div class="skill reveal"><span>Git &amp; GitHub</span><div class="bar"><div class="fill" data-w="78"></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="section-title reveal">Coursework Projects</h2>
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card-icon">📺</div>
+          <h3>Video Streaming over TCP &amp; UDP</h3>
+          <p>A Python streaming application using raw sockets, with length-prefixed
+             JPEG frames over TCP and chunked datagrams over UDP, compared and
+             analysed with Wireshark packet captures.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon">⚡</div>
+          <h3>MapReduce &amp; Big Data</h3>
+          <p>Word counting implemented three ways — plain-Python MapReduce,
+             Hadoop Streaming, and PySpark RDD — and benchmarked on the same dataset.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon">🤖</div>
+          <h3>Machine Learning with Spark MLlib</h3>
+          <p>A complete ML workflow in Spark: data loading, preprocessing,
+             RandomForest training, prediction and evaluation with accuracy,
+             F1-score and confusion matrix.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section alt" id="contact">
+    <div class="container">
+      <h2 class="section-title reveal">Contact</h2>
+      <div class="contact-box reveal">
+        <p>📧 <a href="mailto:Haining.Yu24@student.xjtlu.edu.cn">Haining.Yu24@student.xjtlu.edu.cn</a></p>
+        <p>🏫 Xi'an Jiaotong-Liverpool University, Suzhou, China</p>
+        <p>💻 <a href="https://github.com/" target="_blank" rel="noopener">GitHub Profile</a></p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 Haining Yu · 2472379 · CSI205TC Networking and Distributed Computing ·
+       Deployed with GitHub Pages</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
